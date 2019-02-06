@@ -15,7 +15,7 @@ Open Data has published crime data in major cities for the last two years. This 
 # Wireframes
    - JavaScript
   - Open Crime Data API
-  - 
+![wireframes](https://github.com/shwogud/CrimeData/blob/master/images/wire_diagram.jpg)
   
 # Implementation Timeline
 Day 1: Set up project directory, obtain data from API, decide how to show data whether through a map or something else.
